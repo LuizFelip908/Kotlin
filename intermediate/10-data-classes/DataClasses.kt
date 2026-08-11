@@ -1,5 +1,6 @@
 // Intermediate / Topic 10 - Data Classes
 // Resposta da atividade: usar data class para representar um ponto.
+// Commit: intermediate topic 10
 
 data class Point(val x: Int, val y: Int)
 

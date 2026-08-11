@@ -1,5 +1,6 @@
 // Intermediate / Topic 12 - Sealed Classes
 // Resposta da atividade: modelar diferentes resultados com sealed class.
+// Commit: intermediate topic 12
 
 sealed class Result {
     data class Success(val message: String) : Result()
